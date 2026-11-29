@@ -1,2 +1,2 @@
 Hello from Git!
-version1
+version1 and also v2
